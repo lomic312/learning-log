@@ -40,3 +40,7 @@ learning-log/
 - [Сертификат AvitoTech CTF 2026 — Лев Ветлугин](achievements/%D0%A1%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%20AvitoTech%20CTF%202026%20%E2%80%94%20%D0%9B%D0%B5%D0%B2%20%D0%92%D0%B5%D1%82%D0%BB%D1%83%D0%B3%D0%B8%D0%BD.pdf)
 - [Ветлугин Лев (PDF)](achievements/%D0%92%D0%B5%D1%82%D0%BB%D1%83%D0%B3%D0%B8%D0%BD%20%D0%9B%D0%B5%D0%B2.pdf)
 - [certificate.pdf](achievements/certificate.pdf)
+
+## Источники
+
+- Уильям Шоттс — *«Командная строка Linux. Полное руководство»* (*The Linux Command Line*)
