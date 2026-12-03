@@ -82,9 +82,7 @@ Audio:
 Network:
   Device-1: Intel Alder Lake-P PCH CNVi WiFi driver: iwlwifi
   IF: wlp0s20f3 state: up mac: <filter>
-  IF-ID-1: amn0 state: unknown speed: 10000 Mbps duplex: full mac: N/A
-  IF-ID-2: docker0 state: down mac: <filter>
-  IF-ID-3: tailscale0 state: unknown speed: -1 duplex: full mac: N/A
+  IF-ID-1: docker0 state: down mac: <filter>
 Bluetooth:
   Device-1: Intel AX201 Bluetooth driver: btusb type: USB
   Report: hciconfig ID: hci0 state: up address: <filter> bt-v: 5.2
