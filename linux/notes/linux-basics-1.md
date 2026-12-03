@@ -6,14 +6,14 @@
 lomic@lomic-MCLF-XX:~/study/notes$ date
 ср 02 дек 2026 23:05:38 +05
 
-lomic@lomic-MCLF-XX:~/study/notes$ cal
+```lomic@lomic-MCLF-XX:~/study/notes$ cal
     Декабрь 2026      
 Вс Пн Вт Ср Чт Пт Сб  
        1  2  3  4  5  
  6  7  8  9 10 11 12  
 13 14 15 16 17 18 19  
 20 21 22 23 24 25 26  
-27 28 29 30 31        
+27 28 29 30 31        ```
 
 lomic@lomic-MCLF-XX:~/study/notes$ df -h
 Файл.система   Размер Использовано  Дост Использовано% Cмонтировано в
