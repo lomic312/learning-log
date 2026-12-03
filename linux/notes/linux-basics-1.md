@@ -48,39 +48,62 @@ Swap:          8.0Gi       2.2Gi       5.8Gi
 ```bash
 ~ $ inxi -Fz 
 System:
-  Kernel: 5.15.180-android13-8-00018-g9b2308ac0ad6-ab14563692 arch: aarch64
-    bits: 64
-  Console: pty pts/0 Distro: Android
+  Kernel: 7.0.0-44-generic arch: x86_64 bits: 64
+  Desktop: GNOME v: 50.1 Distro: Ubuntu 26.04.1 LTS (Resolute Raccoon)
 Machine:
-  Message: No machine data: try newer kernel. Is dmidecode installed? Try -M
-    --dmidecode.
+  Type: Laptop System: HUAWEI product: MCLF-XX v: M1010
+    serial: <superuser required>
+  Mobo: HUAWEI model: MCLF-XX-PCB v: M1010 serial: <superuser required>
+    Firmware: UEFI vendor: HUAWEI v: 1.12 date: 04/09/2025
+Battery:
+  ID-1: BAT0 charge: 30.1 Wh (55.9%) condition: 53.8/55.2 Wh (97.4%)
+    volts: 7.62 min: 7.64
 CPU:
-  Info: 3x 4-core model: N/A bits: 64 type: MCP AMP
-  Speed (MHz): avg: 614 min/max: 307:499/1805:2400:2630 cores: 1: 614 2: 614
-    3: 614 4: 614 5: 614 6: 614 7: 614 8: 614
+  Info: 8-core (4-mt/4-st) model: 12th Gen Intel Core i5-12450H bits: 64
+    type: MST AMCP cache: L2: 7 MiB
+  Speed (MHz): avg: 400 min/max: 400/4400:3300 cores: 1: 400 2: 400 3: 400
+    4: 400 5: 400 6: 400 7: 400 8: 400 9: 400 10: 400 11: 400 12: 400
 Graphics:
-  Message: No ARM data found for this feature.
-  Display: server: No display server data found. Headless machine?
-    tty: 80x40
-  API: N/A Message: No API data available in console. Headless machine?
-  Info: Tools: No graphics tools found.
+  Device-1: Intel Alder Lake-P GT1 [UHD Graphics] driver: i915 v: kernel
+  Device-2: Sunwin HD Camera driver: uvcvideo type: USB
+  Display: wayland server: X.Org v: 24.1.10 with: Xwayland v: 24.1.10
+    compositor: gnome-shell driver: dri: iris gpu: i915
+    resolution: 1920x1200~60Hz
+  API: EGL v: 1.5 drivers: iris,swrast
+    platforms: gbm,wayland,x11,surfaceless,device
+  API: OpenGL v: 4.6 compat-v: 4.5 vendor: intel mesa v: 26.0.8-1ubuntu0.3
+    renderer: Mesa Intel Graphics (ADL GT2)
+  Info: Tools: api: eglinfo,glxinfo x11: xdriinfo, xdpyinfo, xprop, xrandr
 Audio:
-  Message: No ARM data found for this feature.
+  Device-1: Intel Alder Lake PCH-P High Definition Audio
+    driver: sof-audio-pci-intel-tgl
+  API: ALSA v: k7.0.0-44-generic status: kernel-api
+  Server-1: PipeWire v: 1.6.2 status: active
 Network:
-  Message: No ARM data found for this feature.
+  Device-1: Intel Alder Lake-P PCH CNVi WiFi driver: iwlwifi
+  IF: wlp0s20f3 state: up mac: <filter>
+  IF-ID-1: amn0 state: unknown speed: 10000 Mbps duplex: full mac: N/A
+  IF-ID-2: docker0 state: down mac: <filter>
+  IF-ID-3: tailscale0 state: unknown speed: -1 duplex: full mac: N/A
+Bluetooth:
+  Device-1: Intel AX201 Bluetooth driver: btusb type: USB
+  Report: hciconfig ID: hci0 state: up address: <filter> bt-v: 5.2
 Drives:
-  Local Storage: total: 0 KiB used: 132.31 GiB
+  Local Storage: total: 476.94 GiB used: 45.47 GiB (9.5%)
+  ID-1: /dev/nvme0n1 vendor: Western Digital model: WD PC SN740
+    SDDPNQD-512G-1127 size: 476.94 GiB
 Partition:
-  ID-1: / size: 2.66 GiB used: 2.66 GiB (100.0%) fs: n/a dev: /dev/dm-15
-  ID-2: /cache size: 86.9 MiB used: 48 KiB (0.1%) fs: n/a dev: /dev/sda13
+  ID-1: / size: 467.35 GiB used: 45.45 GiB (9.7%) fs: ext4 dev: /dev/nvme0n1p2
+  ID-2: /boot/efi size: 1.05 GiB used: 17.3 MiB (1.6%) fs: vfat
+    dev: /dev/nvme0n1p1
 Swap:
-  Alert: No swap data was found.
+  ID-1: swap-1 type: file size: 4 GiB used: 448 KiB (0.0%) file: /swap.img
 Sensors:
-  Src: lm-sensors Missing: Required tool sensors not installed. Check
-    --recommends
+  System Temperatures: cpu: 35.0 C mobo: N/A
+  Fan Speeds (rpm): cpu: 1740
 Info:
-  Memory: total: N/A available: 7.23 GiB used: 5.71 GiB (79.0%)
-  Processes: 2 Uptime: 34d 11h 31m Init: N/A Shell: Bash inxi: 3.3.41
+  Memory: total: 8 GiB note: est. available: 6.98 GiB used: 3.64 GiB (52.2%)
+  Processes: 342 Uptime: 1h 1m Shell: Bash inxi: 3.3.40
 ```
 
 ## Завершение сеанса
