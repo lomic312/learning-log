@@ -38,5 +38,42 @@ Swap:          8.0Gi       2.2Gi       5.8Gi
 *Ключи* (по-умному — опции или флаги) - это дополнительные параметры команды, которые меняют её поведение. Обычно начинаются с - (короткие) или -- (длинные).
 
 В данном случае df -h (human-readable) показать в удобном человеко читаемом формате, а не в битах
-
+***Данные о системе***
+```
+~ $ inxi -Fz
+System:
+  Kernel: 5.15.180-android13-8-00018-g9b2308ac0ad6-ab14563692 arch: aarch64
+    bits: 64
+  Console: pty pts/0 Distro: Android
+Machine:
+  Message: No machine data: try newer kernel. Is dmidecode installed? Try -M
+    --dmidecode.
+CPU:
+  Info: 3x 4-core model: N/A bits: 64 type: MCP AMP
+  Speed (MHz): avg: 614 min/max: 307:499/1805:2400:2630 cores: 1: 614 2: 614
+    3: 614 4: 614 5: 614 6: 614 7: 614 8: 614
+Graphics:
+  Message: No ARM data found for this feature.
+  Display: server: No display server data found. Headless machine?
+    tty: 80x40
+  API: N/A Message: No API data available in console. Headless machine?
+  Info: Tools: No graphics tools found.
+Audio:
+  Message: No ARM data found for this feature.
+Network:
+  Message: No ARM data found for this feature.
+Drives:
+  Local Storage: total: 0 KiB used: 132.31 GiB
+Partition:
+  ID-1: / size: 2.66 GiB used: 2.66 GiB (100.0%) fs: n/a dev: /dev/dm-15
+  ID-2: /cache size: 86.9 MiB used: 48 KiB (0.1%) fs: n/a dev: /dev/sda13
+Swap:
+  Alert: No swap data was found.
+Sensors:
+  Src: lm-sensors Missing: Required tool sensors not installed. Check
+    --recommends
+Info:
+  Memory: total: N/A available: 7.23 GiB used: 5.71 GiB (79.0%)
+  Processes: 2 Uptime: 34d 11h 31m Init: N/A Shell: Bash inxi: 3.3.41
+```
 Завершить сианс работы с терменалом можно, закрыв терменал или использовать команду exit.
