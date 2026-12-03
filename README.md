@@ -1,1 +1,49 @@
 # learning-log
+
+Личный журнал обучения: конспекты, шпаргалки и сертификаты по Linux, DevOps и программированию.
+
+## Структура репозитория
+
+```text
+learning-log/
+├── linux/
+│   ├── README.md
+│   └── notes/
+│       ├── linux-basics-1.md
+│       └── linux-basics-2.md
+├── achievements/
+│   ├── certificate.pdf
+│   ├── Ветлугин Лев.pdf
+│   └── Сертификат AvitoTech CTF 2026 — Лев Ветлугин.pdf
+├── .gitignore
+└── README.md
+```
+
+## Конспекты
+
+### Linux
+
+| # | Тема | Файл |
+|---|---|---|
+| 1 | Основы Linux, командная оболочка и базовые команды | [linux-basics-1.md](linux/notes/linux-basics-1.md) |
+| 2 | Навигация по файловой системе (`pwd`, `cd`, `ls`, `tree`) | [linux-basics-2.md](linux/notes/linux-basics-2.md) |
+
+### Планируемые направления
+
+- **Linux** — права доступа, процессы, systemd, bash-скрипты, сети
+- **Git** — ветвление, rebase, работа с удалёнными репозиториями
+- **Docker** — контейнеры, образы, Dockerfile, Docker Compose
+- **Python** — автоматизация, скрипты, работа с ОС и API
+- **DevOps** — CI/CD, мониторинг, инфраструктура как код
+
+## Достижения и сертификаты
+
+- [Сертификат AvitoTech CTF 2026 — Лев Ветлугин](achievements/%D0%A1%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%20AvitoTech%20CTF%202026%20%E2%80%94%20%D0%9B%D0%B5%D0%B2%20%D0%92%D0%B5%D1%82%D0%BB%D1%83%D0%B3%D0%B8%D0%BD.pdf)
+- [Ветлугин Лев (PDF)](achievements/%D0%92%D0%B5%D1%82%D0%BB%D1%83%D0%B3%D0%B8%D0%BD%20%D0%9B%D0%B5%D0%B2.pdf)
+- [certificate.pdf](achievements/certificate.pdf)
+
+## Правила оформления
+
+- Новые разделы создаются в корне репозитория (`linux/`, `git/`, `docker/`, `python/` и т.д.).
+- Имена файлов заметок — в `kebab-case` на английском (например, `file-permissions.md`).
+- В каждом конспекте используются заголовки Markdown (`#`, `##`), блоки кода с указанием языка и таблицы для списков команд.
