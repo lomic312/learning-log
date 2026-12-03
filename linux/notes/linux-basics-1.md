@@ -5,11 +5,11 @@ Linux - семейство свободных операционных сист�
 
 
 **Некоторые простые команды.**
-
+```
 lomic@lomic-MCLF-XX:~/study/notes$ date
 ср 02 дек 2026 23:05:38 +05
 
-```lomic@lomic-MCLF-XX:~/study/notes$ cal
+lomic@lomic-MCLF-XX:~/study/notes$ cal
     Декабрь 2026      
 Вс Пн Вт Ср Чт Пт Сб  
        1  2  3  4  5  
