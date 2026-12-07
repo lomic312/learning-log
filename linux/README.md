@@ -7,7 +7,7 @@
 1. [Основы Linux, командная оболочка и базовые команды](notes/linux-basics-1.md)
 2. [Навигация в Linux (`pwd`, `cd`, `ls`, `tree`)](notes/linux-basics-2.md)
 3. [Исследование системы (`ls`, `file`, `less`, структура каталогов)](notes/linux-basics-3.md)
-4. [Операции с файлами и каталогами (`mkdir`, `cp`, групповые символы)](notes/linux-basics-4.md)
+4. [Операции с файлами и каталогами (`cp`, `mv`, `mkdir`, `rm`, `ln`)](notes/linux-basics-4.md)
 
 ## Источники
 
