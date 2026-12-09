@@ -9,6 +9,7 @@
 3. [Исследование системы (`ls`, `file`, `less`, структура каталогов)](notes/linux-basics-3.md)
 4. [Операции с файлами и каталогами (`cp`, `mv`, `mkdir`, `rm`, `ln`)](notes/linux-basics-4.md)
 5. [Работа с командами (`type`, `which`, `man`, `info`, `alias`)](notes/linux-basics-5.md)
+6. [Перенаправление ввода-вывода (`>`, `>>`, потоки текста)](notes/linux-basics-6.md)
 
 ## Источники
 
