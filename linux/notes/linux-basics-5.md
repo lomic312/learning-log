@@ -8,6 +8,10 @@
 | `which` | показывает путь к исполняемому файлу программы |
 | `help` | выводит справку по встроенным командам `bash` |
 | `man` | открывает подробное руководство по программе |
+| `whatis` | выводит краткое описание команды в одну строку |
+| `apropos` | ищет подходящие команды по ключевому слову в описаниях `man` |
+| `info` | открывает гипертекстовую документацию GNU |
+| `alias` / `unalias` | создаёт и удаляет пользовательские псевдонимы команд |
 
 ## Определение типа и расположения команды (`type` и `which`)
 
@@ -97,3 +101,70 @@ $ man 2 ls
 Нет справочной страницы для ls в разделе 2
 $ man 5 passwd   # откроет описание формата файла /etc/passwd
 ```
+
+### `whatis` и `apropos` — быстрый поиск по справке
+
+`whatis` выводит краткое однострочное описание команды из `man`:
+
+```bash
+$ whatis ls
+ls (1)               - List directory contents. Ignore files and directories ...
+$ whatis cat
+cat (1)              - Concatenate FILE(s), or standard input, to standard ou...
+$ whatis file
+FILE (3type)         - input/output stream
+file (1)             - determine file type
+```
+
+`apropos` ищет все страницы руководства, в названии или описании которых есть нужное слово — удобно, когда не помнишь точное имя команды:
+
+```bash
+$ apropos inet
+inet (3)             - Internet address manipulation routines
+inet_addr (3)        - Internet address manipulation routines
+inetutils-telnet (1) - user interface to the TELNET protocol
+update-inetd (8)     - create, remove, enable or disable entry /etc/inetd.conf
+...
+```
+
+### `info` — документация проекта GNU
+
+У многих базовых утилит есть подробная документация в формате `info` со структурой в виде узлов и гиперссылок:
+
+```text
+$ info dir
+File: coreutils.info,  Node: dir invocation,  Next: vdir invocation,  Prev: ls invocation,  Up: Directory listing
+
+10.2 'dir': Briefly list directory contents
+===========================================
+
+'dir' is equivalent to 'ls -C -b'; that is, by default files are listed
+in columns, sorted vertically, and special characters are represented by
+backslash escape sequences.
+```
+
+Команды для навигации в `info`:
+
+| Клавиша | Действие |
+| --- | --- |
+| `?` | вывести справку |
+| `Page Up` / `Backspace` | предыдущая страница |
+| `Page Down` / `Пробел` | следующая страница |
+| `n` | следующий узел (*next*) |
+| `p` | предыдущий узел (*previous*) |
+| `u` | родительский узел (*up*), обычно меню |
+| `Enter` | перейти по гиперссылке под курсором |
+| `q` | выход (*quit*) |
+
+## Псевдонимы команд (`alias` и `unalias`)
+
+С помощью `alias` можно создать короткий псевдоним для длинной команды или сразу для цепочки команд через `;`, а `unalias` удаляет созданный псевдоним:
+
+```bash
+$ alias                            # показать список всех активных псевдонимов
+$ alias ll='ls -la'                # создать псевдоним (без пробелов вокруг =)
+$ alias go='cd /tmp; ls; cd -'     # можно объединить несколько команд через ;
+$ unalias ll                       # удалить псевдоним ll
+```
+
+> Псевдонимы, созданные напрямую в терминале через `alias`, хранятся **только до завершения текущего сеанса командной оболочки**. После закрытия терминала они исчезнут — для постоянного сохранения их записывают в `~/.bashrc`.
