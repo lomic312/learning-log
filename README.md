@@ -13,7 +13,8 @@ learning-log/
 │       ├── linux-basics-2.md
 │       ├── linux-basics-3.md
 │       ├── linux-basics-4.md
-│       └── linux-basics-5.md
+│       ├── linux-basics-5.md
+│       └── linux-basics-6.md
 ├── achievements/
 │   ├── certificate.pdf
 │   ├── Ветлугин Лев.pdf
@@ -32,6 +33,7 @@ learning-log/
 | 3 | Исследование системы (`ls`, `file`, `less`, структура каталогов) | [linux-basics-3.md](linux/notes/linux-basics-3.md) |
 | 4 | Операции с файлами и каталогами (`cp`, `mv`, `mkdir`, `rm`, `ln`) | [linux-basics-4.md](linux/notes/linux-basics-4.md) |
 | 5 | Работа с командами (`type`, `which`, `man`, `info`, `alias`) | [linux-basics-5.md](linux/notes/linux-basics-5.md) |
+| 6 | Перенаправление ввода-вывода (`>`, `>>`, потоки текста) | [linux-basics-6.md](linux/notes/linux-basics-6.md) |
 
 ### В планах
 
