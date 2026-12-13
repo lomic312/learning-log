@@ -33,8 +33,8 @@
 Сразу после установки Git нужно указать имя и email — они записываются в каждый коммит и дальше в истории не меняются:
 
 ```bash
-$ git config --global user.name "John Doe"
-$ git config --global user.email johndoe@example.com
+$ git config --global user.name "lomic"
+$ git config --global user.email lomic@example.com
 ```
 
 Флаг `--global` сохраняет настройки один раз для всех проектов пользователя (`~/.gitconfig`). Если для конкретного проекта нужны другие данные, команду запускают без `--global` прямо внутри папки этого проекта.
