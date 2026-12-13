@@ -15,6 +15,10 @@ learning-log/
 │       ├── linux-basics-4.md
 │       ├── linux-basics-5.md
 │       └── linux-basics-6.md
+├── git/
+│   ├── README.md
+│   └── notes/
+│       └── git-basics-1.md
 ├── achievements/
 │   ├── certificate.pdf
 │   ├── Ветлугин Лев.pdf
@@ -35,6 +39,12 @@ learning-log/
 | 5 | Работа с командами (`type`, `which`, `man`, `info`, `alias`) | [linux-basics-5.md](linux/notes/linux-basics-5.md) |
 | 6 | Перенаправление ввода-вывода, конвейеры и фильтры (`>`, `>>`, `2>`, `/dev/null`, `tee`) | [linux-basics-6.md](linux/notes/linux-basics-6.md) |
 
+### Git
+
+| # | Тема | Файл |
+|---|---|---|
+| 1 | Основы Git: устройство, три состояния и первоначальная настройка | [git-basics-1.md](git/notes/git-basics-1.md) |
+
 ### В планах
 
 - **Linux** — права доступа, процессы, systemd, bash-скрипты, сети
@@ -52,3 +62,4 @@ learning-log/
 ## Источники
 
 - Уильям Шоттс — *«Командная строка Linux. Полное руководство»* (*The Linux Command Line*)
+- Скотт Чакон, Бен Штрауб — *Pro Git*
