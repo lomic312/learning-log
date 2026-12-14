@@ -14,7 +14,8 @@ learning-log/
 │       ├── linux-basics-3.md
 │       ├── linux-basics-4.md
 │       ├── linux-basics-5.md
-│       └── linux-basics-6.md
+│       ├── linux-basics-6.md
+│       └── linux-basics-7.md
 ├── git/
 │   ├── README.md
 │   └── notes/
@@ -38,6 +39,7 @@ learning-log/
 | 4 | Операции с файлами и каталогами (`cp`, `mv`, `mkdir`, `rm`, `ln`) | [linux-basics-4.md](linux/notes/linux-basics-4.md) |
 | 5 | Работа с командами (`type`, `which`, `man`, `info`, `alias`) | [linux-basics-5.md](linux/notes/linux-basics-5.md) |
 | 6 | Перенаправление ввода-вывода, конвейеры и фильтры (`>`, `>>`, `2>`, `/dev/null`, `tee`) | [linux-basics-6.md](linux/notes/linux-basics-6.md) |
+| 7 | Раскрытие и подстановки в оболочке (`echo`, `$(( ))`, `{ }`) | [linux-basics-7.md](linux/notes/linux-basics-7.md) |
 
 ### Git
 
