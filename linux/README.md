@@ -10,7 +10,7 @@
 4. [Операции с файлами и каталогами (`cp`, `mv`, `mkdir`, `rm`, `ln`)](notes/linux-basics-4.md)
 5. [Работа с командами (`type`, `which`, `man`, `info`, `alias`)](notes/linux-basics-5.md)
 6. [Перенаправление ввода-вывода, конвейеры и фильтры (`>`, `>>`, `2>`, `/dev/null`, `tee`)](notes/linux-basics-6.md)
-7. [Раскрытие и подстановки в оболочке (`echo`, `$(( ))`, `{ }`)](notes/linux-basics-7.md)
+7. [Раскрытие и подстановки в оболочке (`echo`, `$(( ))`, `{ }`, `$( )`)](notes/linux-basics-7.md)
 
 ## Источники
 
