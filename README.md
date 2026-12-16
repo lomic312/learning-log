@@ -16,7 +16,8 @@ learning-log/
 │       ├── linux-basics-5.md
 │       ├── linux-basics-6.md
 │       ├── linux-basics-7.md
-│       └── linux-basics-8.md
+│       ├── linux-basics-8.md
+│       └── linux-basics-9.md
 ├── git/
 │   ├── README.md
 │   └── notes/
@@ -42,6 +43,7 @@ learning-log/
 | 6 | Перенаправление ввода-вывода, конвейеры и фильтры (`>`, `>>`, `2>`, `/dev/null`, `tee`) | [linux-basics-6.md](linux/notes/linux-basics-6.md) |
 | 7 | Раскрытие, подстановки и экранирование (`echo`, `$(( ))`, `{ }`, `$( )`, кавычки) | [linux-basics-7.md](linux/notes/linux-basics-7.md) |
 | 8 | Горячие клавиши, автодополнение и история команд (`clear`, `history`, `Ctrl+R`) | [linux-basics-8.md](linux/notes/linux-basics-8.md) |
+| 9 | Права доступа и пользователи (`chmod`, `chown`, `sudo`, `umask`) | [linux-basics-9.md](linux/notes/linux-basics-9.md) |
 
 ### Git
 
