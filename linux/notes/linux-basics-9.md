@@ -204,7 +204,26 @@ sudo chown [владелец][:[группа]] файл...
 
 | Аргумент | Результат |
 | --- | --- |
-| `bob file` | сделает владельцем пользователя `bob` |
-| `bob:users file` | сделает владельцем `bob`, а группой — `users` |
+| `lomic file` | сделает владельцем пользователя `lomic` |
+| `lomic:users file` | сделает владельцем `lomic`, а группой — `users` |
 | `:admins file` | сменит только группу на `admins` (то же самое делает `chgrp admins file`) |
-| `bob: file` | сделает владельцем `bob` и выставит его основную группу |
+| `lomic: file` | сделает владельцем `lomic` и выставит его основную группу |
+
+Практический пример — при копировании через `sudo` у файла владельцем становится `root`, и его можно сразу передать нужному пользователю и его основной группе:
+
+```bash
+$ sudo cp myfile.txt ~tony
+$ sudo ls -l ~tony/myfile.txt
+-rw-r--r-- 1 root root 8031 2012-03-20 14:30 /home/tony/myfile.txt
+$ sudo chown tony: ~tony/myfile.txt
+$ sudo ls -l ~tony/myfile.txt
+-rw-r--r-- 1 tony tony 8031 2012-03-20 14:30 /home/tony/myfile.txt
+```
+
+## Изменение пароля (`passwd`)
+
+Для смены собственного пароля (или пароля другого пользователя с `sudo`) используется команда `passwd`:
+
+```bash
+passwd [пользователь]
+```

@@ -13,6 +13,7 @@
 7. [Раскрытие, подстановки и экранирование (`echo`, `$(( ))`, `{ }`, `$( )`, кавычки)](notes/linux-basics-7.md)
 8. [Горячие клавиши, автодополнение и история команд (`clear`, `history`, `Ctrl+R`)](notes/linux-basics-8.md)
 9. [Права доступа и пользователи (`chmod`, `chown`, `sudo`, `umask`)](notes/linux-basics-9.md)
+10. [Процессы (`ps`, `top`, `jobs`, `kill`)](notes/linux-basics-10.md)
 
 ## Источники
 
