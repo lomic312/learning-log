@@ -17,7 +17,8 @@ learning-log/
 │       ├── linux-basics-6.md
 │       ├── linux-basics-7.md
 │       ├── linux-basics-8.md
-│       └── linux-basics-9.md
+│       ├── linux-basics-9.md
+│       └── linux-basics-10.md
 ├── git/
 │   ├── README.md
 │   └── notes/
@@ -44,6 +45,7 @@ learning-log/
 | 7 | Раскрытие, подстановки и экранирование (`echo`, `$(( ))`, `{ }`, `$( )`, кавычки) | [linux-basics-7.md](linux/notes/linux-basics-7.md) |
 | 8 | Горячие клавиши, автодополнение и история команд (`clear`, `history`, `Ctrl+R`) | [linux-basics-8.md](linux/notes/linux-basics-8.md) |
 | 9 | Права доступа и пользователи (`chmod`, `chown`, `sudo`, `umask`) | [linux-basics-9.md](linux/notes/linux-basics-9.md) |
+| 10 | Процессы (`ps`, `top`, `jobs`, `kill`) | [linux-basics-10.md](linux/notes/linux-basics-10.md) |
 
 ### Git
 
