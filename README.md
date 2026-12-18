@@ -9,20 +9,20 @@ learning-log/
 ├── linux/
 │   ├── README.md
 │   └── notes/
-│       ├── linux-basics-1.md
-│       ├── linux-basics-2.md
-│       ├── linux-basics-3.md
-│       ├── linux-basics-4.md
-│       ├── linux-basics-5.md
-│       ├── linux-basics-6.md
-│       ├── linux-basics-7.md
-│       ├── linux-basics-8.md
-│       ├── linux-basics-9.md
+│       ├── linux-basics-01.md
+│       ├── linux-basics-02.md
+│       ├── linux-basics-03.md
+│       ├── linux-basics-04.md
+│       ├── linux-basics-05.md
+│       ├── linux-basics-06.md
+│       ├── linux-basics-07.md
+│       ├── linux-basics-08.md
+│       ├── linux-basics-09.md
 │       └── linux-basics-10.md
 ├── git/
 │   ├── README.md
 │   └── notes/
-│       └── git-basics-1.md
+│       └── git-basics-01.md
 ├── achievements/
 │   ├── certificate.pdf
 │   ├── Ветлугин Лев.pdf
@@ -36,22 +36,22 @@ learning-log/
 
 | # | Тема | Файл |
 |---|---|---|
-| 1 | Основы Linux, базовые команды и установка пакетов | [linux-basics-1.md](linux/notes/linux-basics-1.md) |
-| 2 | Навигация по файловой системе (`pwd`, `cd`, `ls`, `tree`) | [linux-basics-2.md](linux/notes/linux-basics-2.md) |
-| 3 | Исследование системы (`ls`, `file`, `less`, структура каталогов) | [linux-basics-3.md](linux/notes/linux-basics-3.md) |
-| 4 | Операции с файлами и каталогами (`cp`, `mv`, `mkdir`, `rm`, `ln`) | [linux-basics-4.md](linux/notes/linux-basics-4.md) |
-| 5 | Работа с командами (`type`, `which`, `man`, `info`, `alias`) | [linux-basics-5.md](linux/notes/linux-basics-5.md) |
-| 6 | Перенаправление ввода-вывода, конвейеры и фильтры (`>`, `>>`, `2>`, `/dev/null`, `tee`) | [linux-basics-6.md](linux/notes/linux-basics-6.md) |
-| 7 | Раскрытие, подстановки и экранирование (`echo`, `$(( ))`, `{ }`, `$( )`, кавычки) | [linux-basics-7.md](linux/notes/linux-basics-7.md) |
-| 8 | Горячие клавиши, автодополнение и история команд (`clear`, `history`, `Ctrl+R`) | [linux-basics-8.md](linux/notes/linux-basics-8.md) |
-| 9 | Права доступа и пользователи (`chmod`, `chown`, `sudo`, `umask`) | [linux-basics-9.md](linux/notes/linux-basics-9.md) |
+| 1 | Основы Linux, базовые команды и установка пакетов | [linux-basics-01.md](linux/notes/linux-basics-01.md) |
+| 2 | Навигация по файловой системе (`pwd`, `cd`, `ls`, `tree`) | [linux-basics-02.md](linux/notes/linux-basics-02.md) |
+| 3 | Исследование системы (`ls`, `file`, `less`, структура каталогов) | [linux-basics-03.md](linux/notes/linux-basics-03.md) |
+| 4 | Операции с файлами и каталогами (`cp`, `mv`, `mkdir`, `rm`, `ln`) | [linux-basics-04.md](linux/notes/linux-basics-04.md) |
+| 5 | Работа с командами (`type`, `which`, `man`, `info`, `alias`) | [linux-basics-05.md](linux/notes/linux-basics-05.md) |
+| 6 | Перенаправление ввода-вывода, конвейеры и фильтры (`>`, `>>`, `2>`, `/dev/null`, `tee`) | [linux-basics-06.md](linux/notes/linux-basics-06.md) |
+| 7 | Раскрытие, подстановки и экранирование (`echo`, `$(( ))`, `{ }`, `$( )`, кавычки) | [linux-basics-07.md](linux/notes/linux-basics-07.md) |
+| 8 | Горячие клавиши, автодополнение и история команд (`clear`, `history`, `Ctrl+R`) | [linux-basics-08.md](linux/notes/linux-basics-08.md) |
+| 9 | Права доступа и пользователи (`chmod`, `chown`, `sudo`, `umask`) | [linux-basics-09.md](linux/notes/linux-basics-09.md) |
 | 10 | Процессы (`ps`, `top`, `jobs`, `kill`) | [linux-basics-10.md](linux/notes/linux-basics-10.md) |
 
 ### Git
 
 | # | Тема | Файл |
 |---|---|---|
-| 1 | Основы Git: устройство, три состояния и первоначальная настройка | [git-basics-1.md](git/notes/git-basics-1.md) |
+| 1 | Основы Git: устройство, три состояния и первоначальная настройка | [git-basics-01.md](git/notes/git-basics-01.md) |
 
 ### В планах
 
