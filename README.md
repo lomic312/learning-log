@@ -18,7 +18,8 @@ learning-log/
 │       ├── linux-basics-07.md
 │       ├── linux-basics-08.md
 │       ├── linux-basics-09.md
-│       └── linux-basics-10.md
+│       ├── linux-basics-10.md
+│       └── linux-basics-11.md
 ├── git/
 │   ├── README.md
 │   └── notes/
@@ -46,6 +47,7 @@ learning-log/
 | 8 | Горячие клавиши, автодополнение и история команд (`clear`, `history`, `Ctrl+R`) | [linux-basics-08.md](linux/notes/linux-basics-08.md) |
 | 9 | Права доступа и пользователи (`chmod`, `chown`, `sudo`, `umask`) | [linux-basics-09.md](linux/notes/linux-basics-09.md) |
 | 10 | Процессы (`ps`, `top`, `jobs`, `kill`) | [linux-basics-10.md](linux/notes/linux-basics-10.md) |
+| 11 | Окружение (`printenv`, `set`, `export`, `~/.bashrc`) | [linux-basics-11.md](linux/notes/linux-basics-11.md) |
 
 ### Git
 
