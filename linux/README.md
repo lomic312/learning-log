@@ -15,6 +15,7 @@
 9. [Права доступа и пользователи (`chmod`, `chown`, `sudo`, `umask`)](notes/linux-basics-09.md)
 10. [Процессы (`ps`, `top`, `jobs`, `kill`)](notes/linux-basics-10.md)
 11. [Окружение (`printenv`, `set`, `export`, `~/.bashrc`)](notes/linux-basics-11.md)
+12. [Редактор `vi` / `vim`](notes/linux-basics-12.md)
 
 ## Источники
 
