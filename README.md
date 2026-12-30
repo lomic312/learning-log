@@ -20,7 +20,8 @@ learning-log/
 │       ├── linux-basics-09.md
 │       ├── linux-basics-10.md
 │       ├── linux-basics-11.md
-│       └── linux-basics-12.md
+│       ├── linux-basics-12.md
+│       └── linux-basics-13.md
 ├── git/
 │   ├── README.md
 │   └── notes/
@@ -50,6 +51,7 @@ learning-log/
 | 10 | Процессы (`ps`, `top`, `jobs`, `kill`) | [linux-basics-10.md](linux/notes/linux-basics-10.md) |
 | 11 | Окружение (`printenv`, `set`, `export`, `~/.bashrc`) | [linux-basics-11.md](linux/notes/linux-basics-11.md) |
 | 12 | Редактор `vi` / `vim` | [linux-basics-12.md](linux/notes/linux-basics-12.md) |
+| 13 | Настройка приглашения к вводу (`PS1`, ANSI-цвета) | [linux-basics-13.md](linux/notes/linux-basics-13.md) |
 
 ### Git
 
