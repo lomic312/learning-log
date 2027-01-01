@@ -53,7 +53,7 @@ learning-log/
 | 11 | Окружение (`printenv`, `set`, `export`, `~/.bashrc`) | [linux-basics-11.md](linux/notes/linux-basics-11.md) |
 | 12 | Редактор `vi` / `vim` | [linux-basics-12.md](linux/notes/linux-basics-12.md) |
 | 13 | Настройка приглашения к вводу (`PS1`, ANSI-цвета) | [linux-basics-13.md](linux/notes/linux-basics-13.md) |
-| 14 | Управление пакетами (`apt`, `dpkg`, `rpm`, `dnf`) | [linux-basics-14.md](linux/notes/linux-basics-14.md) |
+| 14 | Управление пакетами (`apt`, `dpkg`, `dnf`, `pacman`) | [linux-basics-14.md](linux/notes/linux-basics-14.md) |
 
 ### Git
 
