@@ -108,7 +108,7 @@ python3-minimal/resolute,now 3.14.3-0ubuntu2 amd64 [установлен, авт
 
 *(Пометка `[установлен, автоматически]` означает, что пакет был поставлен не вами вручную, а подтянулся как зависимость для другого пакета — такие пакеты потом можно чистить через `sudo apt autoremove`, когда они больше никому не нужны.)*
 
-> Если имя указывает на виртуальный пакет (например, `python` без цифры версии), `apt-cache show python` сообщит об этом: `N: Can't select versions from package 'python' as it is purely virtual`.
+> Если имя указывает на виртуальный пакет (например, `python` без цифры версии), `apt show python` (или `apt-cache show python`) сообщит об этом: `Package 'python' has no installation candidate` / `purely virtual`.
 
 ### Проверка установленных пакетов и файлов (`dpkg` / `rpm`)
 

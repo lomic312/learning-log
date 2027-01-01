@@ -224,10 +224,10 @@ sudo chown [владелец][:[группа]] файл...
 ```bash
 $ sudo cp myfile.txt ~tony
 $ sudo ls -l ~tony/myfile.txt
--rw-r--r-- 1 root root 8031 2012-03-20 14:30 /home/tony/myfile.txt
+-rw-r--r-- 1 root root 8031 2026-12-18 14:30 /home/tony/myfile.txt
 $ sudo chown tony: ~tony/myfile.txt
 $ sudo ls -l ~tony/myfile.txt
--rw-r--r-- 1 tony tony 8031 2012-03-20 14:30 /home/tony/myfile.txt
+-rw-r--r-- 1 tony tony 8031 2026-12-18 14:30 /home/tony/myfile.txt
 ```
 
 ## Изменение пароля (`passwd`)

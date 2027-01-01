@@ -24,36 +24,30 @@
 Для просмотра содержимого каталога используется команда `ls`. Для древовидного вывода можно использовать `tree`; параметр `-L 1` ограничивает глубину вывода одним уровнем.
 
 ```bash
-root@localhost:/# tree -L 1
-.
-├── apex
+$ tree -L 1 /
+/
 ├── bin -> usr/bin
 ├── boot
-├── data
 ├── dev
 ├── etc
 ├── home
 ├── lib -> usr/lib
-├── linkerconfig
+├── lib64 -> usr/lib64
+├── lost+found
 ├── media
 ├── mnt
-├── odm
 ├── opt
 ├── proc
-├── product
 ├── root
 ├── run
 ├── sbin -> usr/sbin
 ├── srv
 ├── sys
-├── system
-├── system_ext
 ├── tmp
 ├── usr
-├── var
-└── vendor
+└── var
 
-27 directories, 0 files
+20 directories, 0 files
 ```
 
 > Примечание: команда `tree` есть не во всех системах по умолчанию. Базовая команда для просмотра содержимого каталога — `ls`, а `tree` здесь для наглядности.
