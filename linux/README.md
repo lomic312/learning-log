@@ -17,6 +17,7 @@
 11. [Окружение (`printenv`, `set`, `export`, `~/.bashrc`)](notes/linux-basics-11.md)
 12. [Редактор `vi` / `vim`](notes/linux-basics-12.md)
 13. [Настройка приглашения к вводу (`PS1`, ANSI-цвета)](notes/linux-basics-13.md)
+14. [Управление пакетами (`apt`, `dpkg`, `rpm`, `dnf`)](notes/linux-basics-14.md)
 
 ## Источники
 
